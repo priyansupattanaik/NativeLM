@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "NativeLLM",
+    "slug": "NativeLLM",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24,
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "kotlinVersion": "2.1.20",
+            "packagingOptions": {
+              "pickFirst": [
+                "**/libc++_shared.so",
+                "**/libjsc.so"
+              ]
+            }
+          }
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.anonymous.NativeLLM"
+    }
+  }
+}
